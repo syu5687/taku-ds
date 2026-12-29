@@ -14,7 +14,34 @@
                 <div class="contentTab">
                     <div class="itemTab" id="noticeNews">
                         <div class="wrapBasicPlan" id="noticeNews000">
-                            <h3 class="titleItemContent" id="noticeNewsTitle000">10月から入校される高校生の皆様へご案内！</h3>
+                            <h3 class="titleItemContent" id="noticeNewsTitle000">年末年始の休業日につきまして</h3>
+                            <div class="contentItem">
+                                <div class="iframeNews">
+                                    <div class="boxNews">
+                                        <p class="timeNews" id="noticeNewsDate000">2026.12.29</p>
+                                        <p class="txtNoticeNews">お知らせ</p>
+                                    </div>
+                                    <div class="boxContentNews">
+                                        <p>
+                                            平素は格別のご高配を賜り、厚くお礼申し上げます。<br>
+                                            さて、多久自動車学校では年末年始の休業日につきまして、<br>下記のとおり休業日とさせていただきます。<br>
+                                            皆様には大変ご迷惑をおかけいたしますが、<br>ご了承いただきますようお願い申し上げます。<br><br>
+                                             
+                                            <span style="color:red;font-weight: bold;">■2023年12月29日(火) から 2024年1月4日(月)まで</span><br>
+                                             
+                                            ※お問い合わせにつきましては、<br><br>
+                                             
+                                            <span style="color:red;font-weight: bold;">2024年1月5日(火) 以降、順次ご対応させていただきます。</span><br>
+                                             
+                                            入校申込み・資料請求につきましては、常時受け付けしております。
+                                        </p>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <div class="wrapBasicPlan" id="noticeNews001">
+                            <h3 class="titleItemContent" id="noticeNewsTitle001">10月から入校される高校生の皆様へご案内！</h3>
                             <div class="contentItem">
                                 <div class="iframeNews">
                                     <div class="boxNews">
