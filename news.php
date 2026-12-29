@@ -27,11 +27,11 @@
                                             さて、多久自動車学校では年末年始の休業日につきまして、<br class="sp">下記のとおり休業日とさせていただきます。<br>
                                             皆様には大変ご迷惑をおかけいたしますが、<br>ご了承いただきますようお願い申し上げます。<br><br>
                                              
-                                            <span style="color:red;font-weight: bold;">■2023年12月29日(火) から 2024年1月4日(月)まで</span><br><br>
+                                            <span style="color:red;font-weight: bold;">■2026年12月29日(火) から 2027年1月4日(月)まで</span><br><br>
                                              
                                             ※お問い合わせにつきましては、<br>
-                                             
-                                            <span style="color:red;font-weight: bold;">2024年1月5日(火) 以降、順次ご対応させていただきます。</span><br><br>
+                                             <br>
+                                            <span style="color:red;font-weight: bold;">2027年1月5日(火) 以降、順次ご対応させていただきます。</span><br><br>
                                              
                                             入校申込み・資料請求につきましては、常時受け付けしております。
                                         </p>
